@@ -1,0 +1,7 @@
+/workspaces/CS375-Lab3/build/CMakeFiles/fork_demo.dir
+/workspaces/CS375-Lab3/build/CMakeFiles/exec_demo.dir
+/workspaces/CS375-Lab3/build/CMakeFiles/pipe_demo.dir
+/workspaces/CS375-Lab3/build/CMakeFiles/pipeline_demo.dir
+/workspaces/CS375-Lab3/build/CMakeFiles/zombie_demo.dir
+/workspaces/CS375-Lab3/build/CMakeFiles/edit_cache.dir
+/workspaces/CS375-Lab3/build/CMakeFiles/rebuild_cache.dir
